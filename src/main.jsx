@@ -21,7 +21,7 @@ const projects = [
     title: "HireSense",
     description:
       "AI-powered job portal with job discovery, profiles and resume-based matching.",
-    tech: "React • Java • Spring Boot • MySQL",
+    tech: "React â€¢ Java â€¢ Spring Boot â€¢ MySQL",
     link: "#",
   },
   {
@@ -29,7 +29,7 @@ const projects = [
     title: "Food Delivery",
     description:
       "Responsive food delivery website with modern UI, restaurant browsing and user-friendly experience.",
-    tech: "React • JavaScript • CSS",
+    tech: "React â€¢ JavaScript â€¢ CSS",
     link: "https://fooddelivery-coral.vercel.app/",
   },
   {
@@ -37,7 +37,7 @@ const projects = [
     title: "Personal Portfolio",
     description:
       "Responsive developer portfolio with modern UI, animations and contact integration.",
-    tech: "React • Vite • CSS • Framer Motion",
+    tech: "React â€¢ Vite â€¢ CSS â€¢ Framer Motion",
     link: "#home",
   },
 ];
@@ -174,7 +174,7 @@ ${form.name}`;
           >
 
             <p className="tag">
-              CSE STUDENT • REACT FRONTEND DEVELOPER
+              CSE STUDENT â€¢ REACT FRONTEND DEVELOPER
             </p>
 
             <h1>
@@ -259,7 +259,7 @@ ${form.name}`;
         >
 
           <p className="eyebrow">
-            01 — ABOUT
+            01 â€” ABOUT
           </p>
 
           <h2>
@@ -282,7 +282,7 @@ ${form.name}`;
             <div className="about-text">
 
               <p className="section-description">
-                Hello! I’m Bittu Singh, a Computer Science
+                Hello! Iâ€™m Bittu Singh, a Computer Science
                 and Engineering student passionate about
                 software development, modern web technologies,
                 and problem-solving.
@@ -323,7 +323,7 @@ ${form.name}`;
         >
 
           <p className="eyebrow">
-            02 — SKILLS
+            02 â€” SKILLS
           </p>
 
           <h2>
@@ -369,7 +369,7 @@ ${form.name}`;
         >
 
           <p className="eyebrow">
-            03 — PROJECTS
+            03 â€” PROJECTS
           </p>
 
           <h2>
@@ -439,7 +439,7 @@ ${form.name}`;
         >
 
           <p className="eyebrow">
-            04 — EDUCATION
+            04 â€” EDUCATION
           </p>
 
           <div className="education-card">
@@ -447,7 +447,7 @@ ${form.name}`;
             <div>
 
               <h3>
-                Bachelor of Technology —
+                Bachelor of Technology â€”
                 Computer Science
               </h3>
 
@@ -473,7 +473,7 @@ ${form.name}`;
         >
 
           <p className="eyebrow">
-            05 — CONTACT
+            05 â€” CONTACT
           </p>
 
           <h2>
@@ -620,7 +620,7 @@ ${form.name}`;
       <footer>
 
         <p>
-          © 2026 Bittu.dev • React Frontend Developer
+          Â© 2026 Bittu.dev â€¢ React Frontend Developer
         </p>
 
       </footer>
